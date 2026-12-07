@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personas desaparecidas en Ecuador</title>
+  <script>
+    // Aplica el tema guardado antes de pintar, para evitar un parpadeo de color
+    try {
+      const guardado = localStorage.getItem("tema");
+      if (guardado === "light" || guardado === "dark") document.documentElement.dataset.theme = guardado;
+    } catch (e) { /* sin almacenamiento: se usa el tema oscuro */ }
+  </script>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <div id="cargando" class="cargando" role="status">
+    <div class="pulso" aria-hidden="true"><span></span><span></span><span></span></div>
+    <p>Cargando casos…</p>
+  </div>
+
+  <header class="cabecera">
+    <div class="titulo">
+      <h1>Dónde desaparecen las personas en Ecuador</h1>
+      <p class="subtitulo">Reportes con delegación fiscal, 2017 a 2025, y cuánto confiar en cada comparación</p>
+    </div>
+    <div class="controles">
+      <div class="grupo" role="group" aria-label="Tipo de caso">
+        <span class="etiqueta">Casos</span>
+        <div class="segmentado">
+          <button class="opcion activa" data-violentos="false">Todos</button>
+          <button class="opcion" data-violentos="true">Solo causa violenta</button>
+        </div>
+      </div>
+      <div class="grupo" role="group" aria-label="Capa del mapa">
+        <span class="etiqueta">Mapa</span>
+        <div class="segmentado">
+          <button class="opcion activa" data-capa="areas">Áreas</button>
+          <button class="opcion" data-capa="burbujas"
+                  title="Un círculo por provincia (o por cantón); su tamaño indica cuántos casos hay en la selección">Círculos</button>
+        </div>
+      </div>
+      <div class="grupo" role="group" aria-label="Medida del mapa">
+        <div class="segmentado">
+          <button class="opcion activa" data-medida="conteo">Conteo</button>
+          <button class="opcion" data-medida="tasa"
+                  title="Casos por 100 000 habitantes al año (población del INEC)">Tasa por 100 000</button>
+        </div>
+      </div>
+      <button id="tema" class="icono" type="button" aria-label="Cambiar a modo claro" title="Cambiar tema">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="sol" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/><path class="luna" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <section class="indicadores" aria-label="Indicadores de la selección">
+    <div class="kpi">
+      <span class="kpi-etiqueta">Casos en la selección</span>
+      <span class="kpi-valor" id="kpi-casos">–</span>
+      <span class="kpi-nota" id="kpi-casos-nota"></span>
+    </div>
+    <div class="kpi">
+      <span class="kpi-etiqueta">Siguen desaparecidos</span>
+      <span class="kpi-valor" id="kpi-abiertos">–</span>
+      <span class="kpi-nota" id="kpi-abiertos-nota"></span>
+    </div>
+    <div class="kpi">
+      <span class="kpi-etiqueta">Localizados en 30 días o menos</span>
+      <span class="kpi-valor" id="kpi-rapidos">–</span>
+      <span class="kpi-nota" id="kpi-rapidos-nota"></span>
+    </div>
+    <div class="kpi">
+      <span class="kpi-etiqueta">Con causa violenta o criminal (de los localizados)</span>
+      <span class="kpi-valor" id="kpi-violentos">–</span>
+      <span class="kpi-nota" id="kpi-violentos-nota"></span>
+    </div>
+  </section>
+
+  <div class="filtros">
+    <span class="etiqueta">Filtros</span>
+    <div id="chips" class="chips"></div>
+    <button id="limpiar" class="limpiar" type="button">Limpiar selección</button>
+  </div>
+  <p id="resumen" class="solo-lector" aria-live="polite"></p>
+
+  <main class="tablero">
+    <section class="panel panel-mapa">
+      <header class="panel-cabecera">
+        <h2><span class="vista">V1</span> Dónde ocurren los casos <span class="req">R2 · R5</span> <button class="boton-ayuda" type="button" aria-expanded="false" aria-controls="leer-v1" title="Cómo leer este gráfico">?</button></h2>
+        <nav id="migas" class="migas" aria-label="Nivel del mapa"></nav>
+      </header>
+            <div id="leer-v1" class="como-leer" role="note" hidden>
+        <div class="como-leer-cabecera"><strong>Cómo leer el mapa</strong><button type="button" class="cerrar-ayuda" aria-label="Cerrar ayuda">×</button></div>
+        <ul>
+          <li><b>Áreas:</b> el color indica cuántos casos hay en cada provincia o cantón. Usa la barra de colores de abajo para saber qué valor corresponde a cada color.</li>
+          <li><b>Conteo o tasa:</b> el conteo es el número de casos; la tasa es el número de casos por cada 100 000 habitantes al año, y sirve para comparar lugares grandes y pequeños de forma justa.</li>
+          <li><b>Rayas:</b> menos de 20 casos. El valor puede cambiar mucho por azar, así que no conviene sacar conclusiones.</li>
+          <li><b>Gris:</b> menos de 5 casos. El número no se muestra para proteger a las personas.</li>
+          <li><b>Círculos</b> (botón «Círculos» arriba): cada círculo es una provincia, o un cantón si elegiste una provincia. Su tamaño indica cuántos casos hay en la selección actual, así que cambia cuando filtras por periodo, sexo, edad o causa. Un borde discontinuo significa menos de 20 casos.</li>
+          <li>Pasa el cursor sobre un lugar para ver sus números y, en modo tasa, el intervalo de confianza.</li>
+        </ul>
+      </div>
+      <p class="ayuda">Clic en una provincia para ver sus cantones. Rueda o botones para acercar; arrastra para mover.</p>
+      <div class="mapa-contenedor">
+        <div id="v1"></div>
+        <div class="mapa-botones" role="group" aria-label="Controles del mapa">
+          <button type="button" data-zoom="mas" aria-label="Acercar">+</button>
+          <button type="button" data-zoom="menos" aria-label="Alejar">−</button>
+          <button type="button" data-zoom="encuadrar" aria-label="Encuadrar la selección" title="Encuadrar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="panel panel-tiempo">
+      <header class="panel-cabecera">
+        <h2><span class="vista">V2</span> Casos por mes <span class="req">R1 · R5</span> <button class="boton-ayuda" type="button" aria-expanded="false" aria-controls="leer-v2" title="Cómo leer este gráfico">?</button></h2>
+        <div class="reproductor">
+          <span id="ventana" class="ventana" aria-live="off"></span>
+          <button id="reproducir" class="boton-play" type="button" aria-pressed="false"
+                  title="Recorre 2017–2025 con una ventana de 12 meses">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="icono-play" d="M8 5v14l11-7z"/><path class="icono-pausa" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+            <span>Reproducir</span>
+          </button>
+        </div>
+      </header>
+      <div id="leer-v2" class="como-leer" role="note" hidden>
+        <div class="como-leer-cabecera"><strong>Cómo leer la serie</strong><button type="button" class="cerrar-ayuda" aria-label="Cerrar ayuda">×</button></div>
+        <ul>
+          <li>Cada punto de la línea es el número de casos de un mes.</li>
+          <li>Las franjas grises marcan hechos importantes, como el estado de excepción por COVID-19, y los últimos seis meses, que son <b>provisionales</b> (línea punteada) porque todavía llegan denuncias tardías.</li>
+          <li>Arrastra sobre el gráfico para elegir un periodo: las demás vistas muestran solo ese periodo.</li>
+          <li>«Reproducir» recorre 2017 a 2025 con una ventana de 12 meses.</li>
+        </ul>
+      </div>
+      <p class="ayuda">Arrastra sobre el gráfico para elegir un periodo; las demás vistas se actualizan mientras arrastras.</p>
+      <div id="v2"></div>
+    </section>
+    <section class="panel panel-perfil">
+      <header class="panel-cabecera">
+        <h2><span class="vista">V3</span> A quién afecta <span class="req">R3</span> <button class="boton-ayuda" type="button" aria-expanded="false" aria-controls="leer-v3" title="Cómo leer este gráfico">?</button></h2>
+      </header>
+      <div id="leer-v3" class="como-leer" role="note" hidden>
+        <div class="como-leer-cabecera"><strong>Cómo leer la pirámide</strong><button type="button" class="cerrar-ayuda" aria-label="Cerrar ayuda">×</button></div>
+        <ul>
+          <li>Cada fila es un grupo de edad de cinco años. Las barras muestran qué porcentaje de los casos de la selección está en ese grupo: <b>hombres a la izquierda</b> y <b>mujeres a la derecha</b>.</li>
+          <li>La <b>línea vertical oscura</b> es el mismo porcentaje en todo el país. Si una barra pasa la línea, ese grupo pesa más en la selección que en el país.</li>
+          <li>Haz clic en una fila para filtrar todas las vistas por ese sexo y edad.</li>
+        </ul>
+      </div>
+      <p class="ayuda">Barras: selección actual. Línea vertical: referencia nacional. Clic en una fila para filtrar.</p>
+      <div id="v3"></div>
+    </section>
+    <section class="panel panel-resolucion">
+      <header class="panel-cabecera">
+        <h2><span class="vista">V4</span> Qué tan rápido se localiza a las personas <span class="req">R5</span> <button class="boton-ayuda" type="button" aria-expanded="false" aria-controls="leer-v4" title="Cómo leer este gráfico">?</button></h2>
+      </header>
+      <div id="leer-v4" class="como-leer" role="note" hidden>
+        <div class="como-leer-cabecera"><strong>Cómo leer las curvas</strong><button type="button" class="cerrar-ayuda" aria-label="Cerrar ayuda">×</button></div>
+        <ul>
+          <li>Cada línea es un año de desaparición. Muestra qué porcentaje de esas personas ya fue <b>localizado</b> después de cierto número de días (eje horizontal).</li>
+          <li>Una línea <b>más alta</b> significa que las personas fueron encontradas más rápido. Los colores van del año más antiguo al más reciente, como indica la lista de la derecha.</li>
+          <li>La franja alrededor de cada línea muestra la incertidumbre (intervalo del 95 %).</li>
+          <li>La tabla de abajo dice cuántos casos se siguen observando en cada día. Si son pocos, la curva es menos confiable.</li>
+          <li>Los casos que siguen abiertos se cuentan solo por el tiempo que se han observado (método de Kaplan y Meier); por eso los años recientes no parecen peores solo por ser recientes.</li>
+        </ul>
+      </div>
+      <p class="ayuda">Kaplan y Meier por año. Mueve el cursor para comparar años en un día; clic para fijar un año.</p>
+      <div id="v4"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    Fuente: Ministerio del Interior del Ecuador, <em>Personas Desaparecidas</em> (CC BY), versión del 17 de septiembre de 2026.
+    Límites cantonales: INEC, 2012. Población: INEC, proyecciones revisión 2024.
+    Las vistas muestran solo datos agregados.
+  </footer>
+
+  <div id="tooltip" class="tooltip" role="tooltip"></div>
+
+  <script src="lib/d3.min.js"></script>
+  <script src="lib/topojson-server.min.js"></script>
+  <script src="lib/topojson-client.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,1046 @@
+{
+ "fuente": "Ministerio del Interior del Ecuador, Personas Desaparecidas (CC BY), versión 17-09-2026",
+ "fecha_publicacion": "2026-09-17",
+ "meses": [
+  "ene 2017",
+  "feb 2017",
+  "mar 2017",
+  "abr 2017",
+  "may 2017",
+  "jun 2017",
+  "jul 2017",
+  "ago 2017",
+  "sep 2017",
+  "oct 2017",
+  "nov 2017",
+  "dic 2017",
+  "ene 2018",
+  "feb 2018",
+  "mar 2018",
+  "abr 2018",
+  "may 2018",
+  "jun 2018",
+  "jul 2018",
+  "ago 2018",
+  "sep 2018",
+  "oct 2018",
+  "nov 2018",
+  "dic 2018",
+  "ene 2019",
+  "feb 2019",
+  "mar 2019",
+  "abr 2019",
+  "may 2019",
+  "jun 2019",
+  "jul 2019",
+  "ago 2019",
+  "sep 2019",
+  "oct 2019",
+  "nov 2019",
+  "dic 2019",
+  "ene 2020",
+  "feb 2020",
+  "mar 2020",
+  "abr 2020",
+  "may 2020",
+  "jun 2020",
+  "jul 2020",
+  "ago 2020",
+  "sep 2020",
+  "oct 2020",
+  "nov 2020",
+  "dic 2020",
+  "ene 2021",
+  "feb 2021",
+  "mar 2021",
+  "abr 2021",
+  "may 2021",
+  "jun 2021",
+  "jul 2021",
+  "ago 2021",
+  "sep 2021",
+  "oct 2021",
+  "nov 2021",
+  "dic 2021",
+  "ene 2022",
+  "feb 2022",
+  "mar 2022",
+  "abr 2022",
+  "may 2022",
+  "jun 2022",
+  "jul 2022",
+  "ago 2022",
+  "sep 2022",
+  "oct 2022",
+  "nov 2022",
+  "dic 2022",
+  "ene 2023",
+  "feb 2023",
+  "mar 2023",
+  "abr 2023",
+  "may 2023",
+  "jun 2023",
+  "jul 2023",
+  "ago 2023",
+  "sep 2023",
+  "oct 2023",
+  "nov 2023",
+  "dic 2023",
+  "ene 2024",
+  "feb 2024",
+  "mar 2024",
+  "abr 2024",
+  "may 2024",
+  "jun 2024",
+  "jul 2024",
+  "ago 2024",
+  "sep 2024",
+  "oct 2024",
+  "nov 2024",
+  "dic 2024",
+  "ene 2025",
+  "feb 2025",
+  "mar 2025",
+  "abr 2025",
+  "may 2025",
+  "jun 2025",
+  "jul 2025",
+  "ago 2025",
+  "sep 2025",
+  "oct 2025",
+  "nov 2025",
+  "dic 2025"
+ ],
+ "grupos_edad": [
+  "0 a 4",
+  "5 a 9",
+  "10 a 14",
+  "15 a 19",
+  "20 a 24",
+  "25 a 29",
+  "30 a 34",
+  "35 a 39",
+  "40 a 44",
+  "45 a 49",
+  "50 a 54",
+  "55 a 59",
+  "60 a 64",
+  "65 a 69",
+  "70 a 74",
+  "75 a 79",
+  "80 a 84",
+  "85 o más"
+ ],
+ "provincias": {
+  "01": "Azuay",
+  "02": "Bolívar",
+  "03": "Cañar",
+  "04": "Carchi",
+  "05": "Cotopaxi",
+  "06": "Chimborazo",
+  "07": "El Oro",
+  "08": "Esmeraldas",
+  "09": "Guayas",
+  "10": "Imbabura",
+  "11": "Loja",
+  "12": "Los Ríos",
+  "13": "Manabí",
+  "14": "Morona Santiago",
+  "15": "Napo",
+  "16": "Pastaza",
+  "17": "Pichincha",
+  "18": "Tungurahua",
+  "19": "Zamora Chinchipe",
+  "20": "Galápagos",
+  "21": "Sucumbíos",
+  "22": "Orellana",
+  "23": "Santo Domingo de los Tsáchilas",
+  "24": "Santa Elena"
+ },
+ "cantones": {
+  "0101": {
+   "nombre": "Cuenca",
+   "prov": "01"
+  },
+  "0102": {
+   "nombre": "Girón",
+   "prov": "01"
+  },
+  "0103": {
+   "nombre": "Gualaceo",
+   "prov": "01"
+  },
+  "0104": {
+   "nombre": "Nabón",
+   "prov": "01"
+  },
+  "0105": {
+   "nombre": "Paute",
+   "prov": "01"
+  },
+  "0106": {
+   "nombre": "Pucará",
+   "prov": "01"
+  },
+  "0107": {
+   "nombre": "San Fernando",
+   "prov": "01"
+  },
+  "0108": {
+   "nombre": "Santa Isabel",
+   "prov": "01"
+  },
+  "0109": {
+   "nombre": "Sígsig",
+   "prov": "01"
+  },
+  "0110": {
+   "nombre": "Oña",
+   "prov": "01"
+  },
+  "0111": {
+   "nombre": "Chordeleg",
+   "prov": "01"
+  },
+  "0112": {
+   "nombre": "El Pan",
+   "prov": "01"
+  },
+  "0113": {
+   "nombre": "Sevilla de Oro",
+   "prov": "01"
+  },
+  "0114": {
+   "nombre": "Guachapala",
+   "prov": "01"
+  },
+  "0115": {
+   "nombre": "Camilo Ponce Enríquez",
+   "prov": "01"
+  },
+  "0201": {
+   "nombre": "Guaranda",
+   "prov": "02"
+  },
+  "0202": {
+   "nombre": "Chillanes",
+   "prov": "02"
+  },
+  "0203": {
+   "nombre": "Chimbo",
+   "prov": "02"
+  },
+  "0204": {
+   "nombre": "Echeandía",
+   "prov": "02"
+  },
+  "0205": {
+   "nombre": "San Miguel",
+   "prov": "02"
+  },
+  "0206": {
+   "nombre": "Caluma",
+   "prov": "02"
+  },
+  "0207": {
+   "nombre": "Las Naves",
+   "prov": "02"
+  },
+  "0301": {
+   "nombre": "Azogues",
+   "prov": "03"
+  },
+  "0302": {
+   "nombre": "Biblián",
+   "prov": "03"
+  },
+  "0303": {
+   "nombre": "Cañar",
+   "prov": "03"
+  },
+  "0304": {
+   "nombre": "La Troncal",
+   "prov": "03"
+  },
+  "0305": {
+   "nombre": "El Tambo",
+   "prov": "03"
+  },
+  "0306": {
+   "nombre": "Déleg",
+   "prov": "03"
+  },
+  "0307": {
+   "nombre": "Suscal",
+   "prov": "03"
+  },
+  "0401": {
+   "nombre": "Tulcán",
+   "prov": "04"
+  },
+  "0402": {
+   "nombre": "Bolívar",
+   "prov": "04"
+  },
+  "0403": {
+   "nombre": "Espejo",
+   "prov": "04"
+  },
+  "0404": {
+   "nombre": "Mira",
+   "prov": "04"
+  },
+  "0405": {
+   "nombre": "Montúfar",
+   "prov": "04"
+  },
+  "0406": {
+   "nombre": "San Pedro de Huaca",
+   "prov": "04"
+  },
+  "0501": {
+   "nombre": "Latacunga",
+   "prov": "05"
+  },
+  "0502": {
+   "nombre": "La Maná",
+   "prov": "05"
+  },
+  "0503": {
+   "nombre": "Pangua",
+   "prov": "05"
+  },
+  "0504": {
+   "nombre": "Pujilí",
+   "prov": "05"
+  },
+  "0505": {
+   "nombre": "Salcedo",
+   "prov": "05"
+  },
+  "0506": {
+   "nombre": "Saquisilí",
+   "prov": "05"
+  },
+  "0507": {
+   "nombre": "Sigchos",
+   "prov": "05"
+  },
+  "0601": {
+   "nombre": "Riobamba",
+   "prov": "06"
+  },
+  "0602": {
+   "nombre": "Alausí",
+   "prov": "06"
+  },
+  "0603": {
+   "nombre": "Colta",
+   "prov": "06"
+  },
+  "0604": {
+   "nombre": "Chambo",
+   "prov": "06"
+  },
+  "0605": {
+   "nombre": "Chunchi",
+   "prov": "06"
+  },
+  "0606": {
+   "nombre": "Guamote",
+   "prov": "06"
+  },
+  "0607": {
+   "nombre": "Guano",
+   "prov": "06"
+  },
+  "0608": {
+   "nombre": "Pallatanga",
+   "prov": "06"
+  },
+  "0609": {
+   "nombre": "Penipe",
+   "prov": "06"
+  },
+  "0610": {
+   "nombre": "Cumandá",
+   "prov": "06"
+  },
+  "0701": {
+   "nombre": "Machala",
+   "prov": "07"
+  },
+  "0702": {
+   "nombre": "Arenillas",
+   "prov": "07"
+  },
+  "0703": {
+   "nombre": "Atahualpa",
+   "prov": "07"
+  },
+  "0704": {
+   "nombre": "Balsas",
+   "prov": "07"
+  },
+  "0705": {
+   "nombre": "Chilla",
+   "prov": "07"
+  },
+  "0706": {
+   "nombre": "El Guabo",
+   "prov": "07"
+  },
+  "0707": {
+   "nombre": "Huaquillas",
+   "prov": "07"
+  },
+  "0708": {
+   "nombre": "Marcabelí",
+   "prov": "07"
+  },
+  "0709": {
+   "nombre": "Pasaje",
+   "prov": "07"
+  },
+  "0710": {
+   "nombre": "Piñas",
+   "prov": "07"
+  },
+  "0711": {
+   "nombre": "Portovelo",
+   "prov": "07"
+  },
+  "0712": {
+   "nombre": "Santa Rosa",
+   "prov": "07"
+  },
+  "0713": {
+   "nombre": "Zaruma",
+   "prov": "07"
+  },
+  "0714": {
+   "nombre": "Las Lajas",
+   "prov": "07"
+  },
+  "0801": {
+   "nombre": "Esmeraldas",
+   "prov": "08"
+  },
+  "0802": {
+   "nombre": "Eloy Alfaro",
+   "prov": "08"
+  },
+  "0803": {
+   "nombre": "Muisne",
+   "prov": "08"
+  },
+  "0804": {
+   "nombre": "Quinindé",
+   "prov": "08"
+  },
+  "0805": {
+   "nombre": "San Lorenzo",
+   "prov": "08"
+  },
+  "0806": {
+   "nombre": "Atacames",
+   "prov": "08"
+  },
+  "0807": {
+   "nombre": "Rioverde",
+   "prov": "08"
+  },
+  "0901": {
+   "nombre": "Guayaquil",
+   "prov": "09"
+  },
+  "0902": {
+   "nombre": "Alfredo Baquerizo Moreno (Juján)",
+   "prov": "09"
+  },
+  "0903": {
+   "nombre": "Balao",
+   "prov": "09"
+  },
+  "0904": {
+   "nombre": "Balzar",
+   "prov": "09"
+  },
+  "0905": {
+   "nombre": "Colimes",
+   "prov": "09"
+  },
+  "0906": {
+   "nombre": "Daule",
+   "prov": "09"
+  },
+  "0907": {
+   "nombre": "Durán",
+   "prov": "09"
+  },
+  "0908": {
+   "nombre": "El Empalme",
+   "prov": "09"
+  },
+  "0909": {
+   "nombre": "El Triunfo",
+   "prov": "09"
+  },
+  "0910": {
+   "nombre": "Milagro",
+   "prov": "09"
+  },
+  "0911": {
+   "nombre": "Naranjal",
+   "prov": "09"
+  },
+  "0912": {
+   "nombre": "Naranjito",
+   "prov": "09"
+  },
+  "0913": {
+   "nombre": "Palestina",
+   "prov": "09"
+  },
+  "0914": {
+   "nombre": "Pedro Carbo",
+   "prov": "09"
+  },
+  "0916": {
+   "nombre": "Samborondón",
+   "prov": "09"
+  },
+  "0918": {
+   "nombre": "Santa Lucía",
+   "prov": "09"
+  },
+  "0919": {
+   "nombre": "Salitre",
+   "prov": "09"
+  },
+  "0920": {
+   "nombre": "San Jacinto de Yaguachi",
+   "prov": "09"
+  },
+  "0921": {
+   "nombre": "Playas",
+   "prov": "09"
+  },
+  "0922": {
+   "nombre": "Simón Bolívar",
+   "prov": "09"
+  },
+  "0923": {
+   "nombre": "Coronel Marcelino Maridueña",
+   "prov": "09"
+  },
+  "0924": {
+   "nombre": "Lomas de Sargentillo",
+   "prov": "09"
+  },
+  "0925": {
+   "nombre": "Nobol",
+   "prov": "09"
+  },
+  "0927": {
+   "nombre": "General Antonio Elizalde",
+   "prov": "09"
+  },
+  "0928": {
+   "nombre": "Isidro Ayora",
+   "prov": "09"
+  },
+  "1001": {
+   "nombre": "Ibarra",
+   "prov": "10"
+  },
+  "1002": {
+   "nombre": "Antonio Ante",
+   "prov": "10"
+  },
+  "1003": {
+   "nombre": "Cotacachi",
+   "prov": "10"
+  },
+  "1004": {
+   "nombre": "Otavalo",
+   "prov": "10"
+  },
+  "1005": {
+   "nombre": "Pimampiro",
+   "prov": "10"
+  },
+  "1006": {
+   "nombre": "San Miguel de Urcuquí",
+   "prov": "10"
+  },
+  "1101": {
+   "nombre": "Loja",
+   "prov": "11"
+  },
+  "1102": {
+   "nombre": "Calvas",
+   "prov": "11"
+  },
+  "1103": {
+   "nombre": "Catamayo",
+   "prov": "11"
+  },
+  "1104": {
+   "nombre": "Celica",
+   "prov": "11"
+  },
+  "1105": {
+   "nombre": "Chaguarpamba",
+   "prov": "11"
+  },
+  "1106": {
+   "nombre": "Espíndola",
+   "prov": "11"
+  },
+  "1107": {
+   "nombre": "Gonzanamá",
+   "prov": "11"
+  },
+  "1108": {
+   "nombre": "Macará",
+   "prov": "11"
+  },
+  "1109": {
+   "nombre": "Paltas",
+   "prov": "11"
+  },
+  "1110": {
+   "nombre": "Puyango",
+   "prov": "11"
+  },
+  "1111": {
+   "nombre": "Saraguro",
+   "prov": "11"
+  },
+  "1112": {
+   "nombre": "Sozoranga",
+   "prov": "11"
+  },
+  "1113": {
+   "nombre": "Zapotillo",
+   "prov": "11"
+  },
+  "1114": {
+   "nombre": "Pindal",
+   "prov": "11"
+  },
+  "1115": {
+   "nombre": "Quilanga",
+   "prov": "11"
+  },
+  "1116": {
+   "nombre": "Olmedo",
+   "prov": "11"
+  },
+  "1201": {
+   "nombre": "Babahoyo",
+   "prov": "12"
+  },
+  "1202": {
+   "nombre": "Baba",
+   "prov": "12"
+  },
+  "1203": {
+   "nombre": "Montalvo",
+   "prov": "12"
+  },
+  "1204": {
+   "nombre": "Puebloviejo",
+   "prov": "12"
+  },
+  "1205": {
+   "nombre": "Quevedo",
+   "prov": "12"
+  },
+  "1206": {
+   "nombre": "Urdaneta",
+   "prov": "12"
+  },
+  "1207": {
+   "nombre": "Ventanas",
+   "prov": "12"
+  },
+  "1208": {
+   "nombre": "Vinces",
+   "prov": "12"
+  },
+  "1209": {
+   "nombre": "Palenque",
+   "prov": "12"
+  },
+  "1210": {
+   "nombre": "Buena Fe",
+   "prov": "12"
+  },
+  "1211": {
+   "nombre": "Valencia",
+   "prov": "12"
+  },
+  "1212": {
+   "nombre": "Mocache",
+   "prov": "12"
+  },
+  "1213": {
+   "nombre": "Quinsaloma",
+   "prov": "12"
+  },
+  "1301": {
+   "nombre": "Portoviejo",
+   "prov": "13"
+  },
+  "1302": {
+   "nombre": "Bolívar",
+   "prov": "13"
+  },
+  "1303": {
+   "nombre": "Chone",
+   "prov": "13"
+  },
+  "1304": {
+   "nombre": "El Carmen",
+   "prov": "13"
+  },
+  "1305": {
+   "nombre": "Flavio Alfaro",
+   "prov": "13"
+  },
+  "1306": {
+   "nombre": "Jipijapa",
+   "prov": "13"
+  },
+  "1307": {
+   "nombre": "Junín",
+   "prov": "13"
+  },
+  "1308": {
+   "nombre": "Manta",
+   "prov": "13"
+  },
+  "1309": {
+   "nombre": "Montecristi",
+   "prov": "13"
+  },
+  "1310": {
+   "nombre": "Paján",
+   "prov": "13"
+  },
+  "1311": {
+   "nombre": "Pichincha",
+   "prov": "13"
+  },
+  "1312": {
+   "nombre": "Rocafuerte",
+   "prov": "13"
+  },
+  "1313": {
+   "nombre": "Santa Ana",
+   "prov": "13"
+  },
+  "1314": {
+   "nombre": "Sucre",
+   "prov": "13"
+  },
+  "1315": {
+   "nombre": "Tosagua",
+   "prov": "13"
+  },
+  "1316": {
+   "nombre": "24 de Mayo",
+   "prov": "13"
+  },
+  "1317": {
+   "nombre": "Pedernales",
+   "prov": "13"
+  },
+  "1318": {
+   "nombre": "Olmedo",
+   "prov": "13"
+  },
+  "1319": {
+   "nombre": "Puerto López",
+   "prov": "13"
+  },
+  "1320": {
+   "nombre": "Jama",
+   "prov": "13"
+  },
+  "1321": {
+   "nombre": "Jaramijó",
+   "prov": "13"
+  },
+  "1322": {
+   "nombre": "San Vicente",
+   "prov": "13"
+  },
+  "1401": {
+   "nombre": "Morona",
+   "prov": "14"
+  },
+  "1402": {
+   "nombre": "Gualaquiza",
+   "prov": "14"
+  },
+  "1403": {
+   "nombre": "Limón Indanza",
+   "prov": "14"
+  },
+  "1404": {
+   "nombre": "Palora",
+   "prov": "14"
+  },
+  "1405": {
+   "nombre": "Santiago",
+   "prov": "14"
+  },
+  "1406": {
+   "nombre": "Sucúa",
+   "prov": "14"
+  },
+  "1407": {
+   "nombre": "Huamboya",
+   "prov": "14"
+  },
+  "1408": {
+   "nombre": "San Juan Bosco",
+   "prov": "14"
+  },
+  "1409": {
+   "nombre": "Taisha",
+   "prov": "14"
+  },
+  "1410": {
+   "nombre": "Logroño",
+   "prov": "14"
+  },
+  "1411": {
+   "nombre": "Pablo Sexto",
+   "prov": "14"
+  },
+  "1412": {
+   "nombre": "Tiwintza",
+   "prov": "14"
+  },
+  "1501": {
+   "nombre": "Tena",
+   "prov": "15"
+  },
+  "1503": {
+   "nombre": "Archidona",
+   "prov": "15"
+  },
+  "1504": {
+   "nombre": "El Chaco",
+   "prov": "15"
+  },
+  "1507": {
+   "nombre": "Quijos",
+   "prov": "15"
+  },
+  "1509": {
+   "nombre": "Carlos Julio Arosemena Tola",
+   "prov": "15"
+  },
+  "1601": {
+   "nombre": "Pastaza",
+   "prov": "16"
+  },
+  "1602": {
+   "nombre": "Mera",
+   "prov": "16"
+  },
+  "1603": {
+   "nombre": "Santa Clara",
+   "prov": "16"
+  },
+  "1604": {
+   "nombre": "Arajuno",
+   "prov": "16"
+  },
+  "1701": {
+   "nombre": "Quito",
+   "prov": "17"
+  },
+  "1702": {
+   "nombre": "Cayambe",
+   "prov": "17"
+  },
+  "1703": {
+   "nombre": "Mejía",
+   "prov": "17"
+  },
+  "1704": {
+   "nombre": "Pedro Moncayo",
+   "prov": "17"
+  },
+  "1705": {
+   "nombre": "Rumiñahui",
+   "prov": "17"
+  },
+  "1707": {
+   "nombre": "San Miguel de los Bancos",
+   "prov": "17"
+  },
+  "1708": {
+   "nombre": "Pedro Vicente Maldonado",
+   "prov": "17"
+  },
+  "1709": {
+   "nombre": "Puerto Quito",
+   "prov": "17"
+  },
+  "1801": {
+   "nombre": "Ambato",
+   "prov": "18"
+  },
+  "1802": {
+   "nombre": "Baños de Agua Santa",
+   "prov": "18"
+  },
+  "1803": {
+   "nombre": "Cevallos",
+   "prov": "18"
+  },
+  "1804": {
+   "nombre": "Mocha",
+   "prov": "18"
+  },
+  "1805": {
+   "nombre": "Patate",
+   "prov": "18"
+  },
+  "1806": {
+   "nombre": "Quero",
+   "prov": "18"
+  },
+  "1807": {
+   "nombre": "San Pedro de Pelileo",
+   "prov": "18"
+  },
+  "1808": {
+   "nombre": "Santiago de Píllaro",
+   "prov": "18"
+  },
+  "1809": {
+   "nombre": "Tisaleo",
+   "prov": "18"
+  },
+  "1901": {
+   "nombre": "Zamora",
+   "prov": "19"
+  },
+  "1902": {
+   "nombre": "Chinchipe",
+   "prov": "19"
+  },
+  "1903": {
+   "nombre": "Nangaritza",
+   "prov": "19"
+  },
+  "1904": {
+   "nombre": "Yacuambi",
+   "prov": "19"
+  },
+  "1905": {
+   "nombre": "Yantzaza",
+   "prov": "19"
+  },
+  "1906": {
+   "nombre": "El Pangui",
+   "prov": "19"
+  },
+  "1907": {
+   "nombre": "Centinela del Cóndor",
+   "prov": "19"
+  },
+  "1908": {
+   "nombre": "Palanda",
+   "prov": "19"
+  },
+  "1909": {
+   "nombre": "Paquisha",
+   "prov": "19"
+  },
+  "2001": {
+   "nombre": "San Cristóbal",
+   "prov": "20"
+  },
+  "2002": {
+   "nombre": "Isabela",
+   "prov": "20"
+  },
+  "2003": {
+   "nombre": "Santa Cruz",
+   "prov": "20"
+  },
+  "2101": {
+   "nombre": "Lago Agrio",
+   "prov": "21"
+  },
+  "2102": {
+   "nombre": "Gonzalo Pizarro",
+   "prov": "21"
+  },
+  "2103": {
+   "nombre": "Putumayo",
+   "prov": "21"
+  },
+  "2104": {
+   "nombre": "Shushufindi",
+   "prov": "21"
+  },
+  "2105": {
+   "nombre": "Sucumbíos",
+   "prov": "21"
+  },
+  "2106": {
+   "nombre": "Cascales",
+   "prov": "21"
+  },
+  "2107": {
+   "nombre": "Cuyabeno",
+   "prov": "21"
+  },
+  "2201": {
+   "nombre": "Francisco de Orellana",
+   "prov": "22"
+  },
+  "2202": {
+   "nombre": "Aguarico",
+   "prov": "22"
+  },
+  "2203": {
+   "nombre": "La Joya de los Sachas",
+   "prov": "22"
+  },
+  "2204": {
+   "nombre": "Loreto",
+   "prov": "22"
+  },
+  "2301": {
+   "nombre": "Santo Domingo",
+   "prov": "23"
+  },
+  "2302": {
+   "nombre": "La Concordia",
+   "prov": "23"
+  },
+  "2401": {
+   "nombre": "Santa Elena",
+   "prov": "24"
+  },
+  "2402": {
+   "nombre": "La Libertad",
+   "prov": "24"
+  },
+  "2403": {
+   "nombre": "Salinas",
+   "prov": "24"
+  }
+ }
+}

@@ -1,0 +1,9 @@
+# Data pipeline and EDA. Tested with Python 3.12 (Windows) and Python 3.14 (Linux).
+pandas==3.0.6
+numpy==2.5.3
+openpyxl==3.1.5
+matplotlib==3.11.2
+ipykernel==7.4.0
+# To run the notebooks from the command line (see README.md)
+nbconvert==7.17.2
+nbclient==0.11.0
