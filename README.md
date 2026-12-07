@@ -4,7 +4,7 @@ An interactive tool to explore **75,764 missing person reports** in Ecuador, fro
 
 ![The tool in rate mode](img/vista_general.png)
 
-Course project for *Visualization Design* (ECMC-COM-1128, 2026SEM02), Yachay Tech University. Author: Daniel I. Troya.
+Author: Daniel I. Troya.
 
 The tool and the notebooks are in Spanish, because the data and the intended users are Ecuadorian. This documentation is in English.
 
@@ -91,4 +91,4 @@ More details are in [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md).
 ## Credits
 
 - Data: Ministerio del Interior del Ecuador (CC BY) and INEC.
-- Libraries: [D3](https://d3js.org) 7.9.0, [topojson-server](https://github.com/topojson/topojson-server) 3.0.1 and [topojson-client](https://github.com/topojson/topojson-client) 3.1.0, all under the ISC license. They are included in `prototipo/lib/`.
+- Libraries: D3.js 7.9.0, topojson-server 3.0.1, and topojson-client 3.1.0 (ISC License). Included in `prototipo/lib/`.
